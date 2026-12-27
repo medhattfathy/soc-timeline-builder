@@ -1,0 +1,3 @@
+Timestamp,DeviceName,AccountName,ActionType,InitiatingProcessFileName,FileName,RemoteIP,RemoteUrl,ProcessCommandLine
+2026-12-27T09:57:30Z,WS-DEMO-01,analyst,ConnectionSuccess,powershell.exe,powershell.exe,203.0.113.42,https://cdn-demo.example.invalid/stage,powershell.exe -w hidden
+2026-12-27T10:45:00Z,WS-DEMO-01,analyst,ProcessCreated,explorer.exe,calc.exe,,,calc.exe

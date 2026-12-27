@@ -1,0 +1,2 @@
+eventTime,phEventCategory,eventType,hostName,user,procName,cmdLine,rawEventMsg
+2026-12-27T09:57:40Z,3,FortiGate-traffic-forward-accept,FW-EDGE-01,analyst,powershell.exe,dest=203.0.113.42:443,Outbound HTTPS allowed to 203.0.113.42

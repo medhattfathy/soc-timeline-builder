@@ -1,0 +1,3 @@
+TimeUtc,LogName,EventId,Level,Provider,Message
+2026-12-27T09:58:05.000Z,Security,4698,Information,Microsoft-Windows-Security-Auditing,A scheduled task was created: \DemoSyncTask pointing to C:\Users\analyst\AppData\Local\Temp\demo.ps1
+2026-12-27T10:02:11.000Z,Microsoft-Windows-Windows Defender/Operational,1116,Warning,Microsoft-Windows-Windows Defender,Sample alert placeholder triggered during lab exercise

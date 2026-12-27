@@ -1,0 +1,2 @@
+TimeUtc,User,Browser,Profile,TargetPath,SourceUrl,Bytes,State,MimeType
+2026-12-27T09:56:02.000Z,analyst,Edge,Default,C:\Users\analyst\Downloads\helper_update.zip,https://verify-demo.example.invalid/helper_update.zip,48210,1,application/zip

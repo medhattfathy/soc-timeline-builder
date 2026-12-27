@@ -1,0 +1,12 @@
+# Generated timeline outputs
+timeline_out/
+*.html
+!sample_data/*.html
+*.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
