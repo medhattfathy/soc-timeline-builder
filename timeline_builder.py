@@ -10,7 +10,7 @@ FortiSIEM, and EZTools/KAPE into one normalized UTC timeline with:
   - summary.md         (ready-to-paste incident summary & top findings)
   - iocs.csv / .json   (extracted public IPs, URLs, domains, SHA-256 hashes, defanged!)
 
-Author : Medhat Fathy (0xmedhat)
+Author : Medhat Fathy (medhattfathy)
 License: MIT
 """
 

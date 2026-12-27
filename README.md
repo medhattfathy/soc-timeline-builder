@@ -1,6 +1,6 @@
 # soc-timeline-builder
 
-Zero-dependency **Multi-Artifact DFIR Timeline Builder** (pure Python stdlib) by **Medhat Fathy (`0xmedhat`)**.
+Zero-dependency **Multi-Artifact DFIR Timeline Builder** (pure Python stdlib) by **Medhat Fathy (`medhattfathy`)**.
 
 Merges CSV, JSON, JSONL exports **and raw Web Server logs** from:
 - **[`win-live-triage`](https://github.com/medhattfathy/win-live-triage)** (`processes.csv`, `browser_history.csv`, `browser_downloads.csv`, `recent_files.csv`, `events_highlights.csv`, `prefetch_listing.csv`, `persistence_startup.csv`, `web_logs_inventory.csv`, `ps_history.csv`, `network_connections.csv`)
